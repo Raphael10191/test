@@ -1,0 +1,27 @@
+/* Karten-Layout fuer Listings: Rahmen, Schatten, Abstaende */
+.card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Titelbild immer gleich dimensionieren (verhindert Spruenge im Grid) */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: var(--padding);
+}
+
+/* Button-Zeile innerhalb der Karte (wrap erlaubt) */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

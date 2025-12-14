@@ -1,0 +1,35 @@
+/* Grid fuer Listing-Karten */
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: calc(var(--padding) * 1.5);
+  margin: var(--padding) 0;
+}
+
+/* Filter-Container: Kartenstil + responsives Grid */
+.listings-filter {
+  background: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--padding);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  align-items: end;
+  margin: var(--padding) 0;
+}
+
+.listings-filter label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+/* Checkbox fuer "Nur verfuegbare" */
+.listings-filter .available-only {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  align-self: end;
+}

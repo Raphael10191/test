@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap');
+
+/* Design-Token und Grundlayout */
+:root {
+  /* Farb- und Typo-Variablen, damit das Theme zentral aenderbar bleibt */
+  --font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+  --color-bg: #f7f7f7;
+  --color-card-bg: #ffffff;
+  --color-primary: #ff385c;
+  --color-secondary: #008489;
+  --color-text: #222222;
+  --color-muted: #717171;
+  --color-border: #dddddd;
+  --border-radius: 16px;
+  --padding-sm: 0.6rem;
+  --padding: 1.2rem;
+  --shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Reset fuer konsistente Box-Sizing und Abstaende */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Grundlegende Body-Typo und Hintergrund */
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  border: none;
+  padding: var(--padding-sm) var(--padding);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Primare Aktionsfarbe (z. B. CTA) */
+button.primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* Sekundaere Buttons z. B. fuer Navigation */
+button.secondary {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+/* Kritische Aktion (Delete) */
+button.delete {
+  background-color: #f14e4e;
+  color: #ffffff;
+}
+
+/* Formulareingaben */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: var(--padding-sm);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--color-border);
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  background-color: var(--color-card-bg);
+  color: var(--color-text);
+}

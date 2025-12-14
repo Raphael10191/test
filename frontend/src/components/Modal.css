@@ -1,0 +1,35 @@
+/* Vollflaechiges Overlay fuer die Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Dialog-Inhalt mit Schatten und Scrollbar */
+.modal {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: var(--padding);
+  position: relative;
+}
+
+/* Kleiner Close-Button oben rechts */
+.modal .close-button {
+  position: absolute;
+  top: var(--padding-sm);
+  right: var(--padding-sm);
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: var(--color-muted);
+}
